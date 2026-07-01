@@ -1,0 +1,27 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# 테스트 커버리지
+coverage/
+*.lcov
+
+# 빌드 산출물
+dist/
+build/
+
+# 환경 설정
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/settings.json
+.idea/
+
+# 임시 파일
+*.tmp
+*.log
